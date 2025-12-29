@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Hotel Management System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>🏨 Hotel Room Booking</h1>
+
+    <form id="bookingForm">
+      <input type="text" id="name" placeholder="Customer Name" />
+
+      <select id="roomType">
+        <option value="">Select Room Type</option>
+        <option value="Standard">Standard (₹1500/day)</option>
+        <option value="Deluxe">Deluxe (₹3000/day)</option>
+      </select>
+
+      <input type="number" id="days" placeholder="Number of Days" />
+
+      <button type="submit" id="submitBtn">Book Room</button>
+    </form>
+
+    <h2>📋 Bookings List</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Room Type</th>
+          <th>Days</th>
+          <th>Total Cost</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="bookingList"></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
